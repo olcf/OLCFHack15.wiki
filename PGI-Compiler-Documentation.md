@@ -5,6 +5,10 @@
 Source modules from Norton's dir `setenv MODULEPATH ${MODULEPATH}:~norton/.modules`
 Type `module switch pgi/15.9.lustre`
 
+### Using CUDA Unified Memory (aka managed memory)
+To enable use of CUDA Unified Memory, use Dave Norton's 15.9 compiler then add "-ta=tesla:managed" to your compilation.
+For details about CUDA Unified Memory see: http://www.pgroup.com/lit/articles/insider/v6n2a4.htm
+
 ### Combining pgi & gnu compilers
 pgcpp has a different name-mangling scheme than g++, however pgc++ can link g++-compiled object files. See https://www.pgroup.com/support/interlan.htm#pgiCpp2gpp
 

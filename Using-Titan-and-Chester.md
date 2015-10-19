@@ -4,6 +4,8 @@ get the prompt and run your test
 you will need to run `aprun` from `$MEMBERWORK/trn001`
 Don't forget the TRN001 or you won't be able to run.
 
+If you get an *"illegal instruction"* error, this probably means that you forgot `aprun`.
+
 ## Using the module command from scripts:
 Source `/opt/modules/default/init/{bash,csh,sh,zsh}`
 

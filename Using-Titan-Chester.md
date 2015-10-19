@@ -1,0 +1,18 @@
+## Run small "interactive" jobs on Chester:
+`qsub -I -l nodes=1,walltime=3600 -A trn001 -V`
+get the prompt and run your test
+you will need to run `aprun` from `$MEMBERWORK/trn001`
+Don't forget the TRN001 or you won't be able to run.
+
+## Using the module command from scripts:
+Source `/opt/modules/default/init/{bash,csh,sh,zsh}`
+
+## How to speed-up data movement
+Adding the `async` clause to data transfers will often force the data to be put into "pinned" memory, which will double the bandwidth of your transfers. With the PGI compiler, you may also want to try adding `-ta=tesla:pin`. Be sure to `acc wait` before you access it on the host again.
+
+## Using cuda-memcheck & nvprof on XK7
+Before using cuda-memcheck or nvprof on the XK7, you must set PMI_NO_FORK=1 in your runtime environment. You can then do:
+`export PMI_NO_FORK=1`
+`aprun -n 1 -N 1 cuda-memcheck ./a.out`
+Limit this to a very short run to prevent a lot of output.
+See slides on nvprof [here](https://github.com/jefflarkin/openacc-hackathon-gpu-profiling)

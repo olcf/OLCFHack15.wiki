@@ -1,3 +1,8 @@
+### C++ 11 issues
+One group had an issue running against the C++ 11 standard with the default PGI.  Chester's versions of C++ were built against an older version of GNU so you must rebuild against a newer version.  You can do that with:
+
+    makelocalrc /opt/pgi/15.7.0/linux86-64/15.7/bin -gcc /opt/gcc/4.8.2/bin/gcc -gpp /opt/gcc/4.8.2/bin/g++ -g77 /opt/gcc/4.8.2/bin/gfortran -x -o >> ~/.mypgcpprc
+
 ### Default version on Chester/Titan
 15.7
 

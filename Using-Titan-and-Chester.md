@@ -6,6 +6,8 @@ Don't forget the TRN001 or you won't be able to run.
 
 If you get an *"illegal instruction"* error, this probably means that you forgot `aprun`.
 
+If you get an error from `aprun` like *unable to change directory*, this probably means you're running from your home directory rather than lustre.
+
 ## Using the module command from scripts:
 Source `/opt/modules/default/init/{bash,csh,sh,zsh}`
 

@@ -20,3 +20,8 @@ Before using cuda-memcheck or nvprof on the XK7, you must set PMI_NO_FORK=1 in y
 `aprun -n 1 -N 1 cuda-memcheck ./a.out`
 Limit this to a very short run to prevent a lot of output.
 See slides on nvprof [here](https://github.com/jefflarkin/openacc-hackathon-gpu-profiling)
+
+## Command Line Profilers
+To use PGI/NVIDIA's command line profile information:
+Set the PGI environment variable `PGI_ACC_TIME=1` to enable OpenACC profile information after your run.  
+Set the NVIDIA environment variable `COMPUTE_PROFILE=1` to enable profile information from the CUDA driver.  Profile information will be outputted to the file "cuda_profile.log".  Beyond the basic time information, you can also create a configuration file to gather hardware profile counters..Full details can be found at: http://docs.nvidia.com/cuda/profiler-users-guide/#compute-command-line-profiler-overview

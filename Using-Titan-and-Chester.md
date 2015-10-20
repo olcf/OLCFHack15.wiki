@@ -16,10 +16,13 @@ Adding the `async` clause to data transfers will often force the data to be put 
 
 ### Using cuda-memcheck & nvprof on XK7
 Before using cuda-memcheck or nvprof on the XK7, you must set PMI_NO_FORK=1 in your runtime environment. You can then do:
-`export PMI_NO_FORK=1`
-`aprun -n 1 -N 1 cuda-memcheck ./a.out`
+  `export PMI_NO_FORK=1`
+  `aprun -n 1 -N 1 cuda-memcheck ./a.out`
 Limit this to a very short run to prevent a lot of output.
+
 See slides on nvprof [here](https://github.com/jefflarkin/openacc-hackathon-gpu-profiling)
+
+Here's [OLCF documentation] on profiling (https://www.olcf.ornl.gov/kb_articles/gpu-performance-tools/)
 
 ### Command Line Profilers
 To use PGI/NVIDIA's command line profile information:

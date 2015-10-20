@@ -1,7 +1,7 @@
 
 The following F77 is for help with debugging via write(print) statements. Normal use:
 ```
-print_acc(array,num,'desc',1)
+print_acc(array,num_elements_to_print,'desc',1)
 ```
 If the code was compiled with OpenACC enabled, this will automatically update the host with the devices copy of `array` and print those values. If the code was compiled without OpenACC, it will simply print the CPU's data. The goal of this routine is to allow one to simply recompile the code with and without OpenACC and diff the output files to see where the code starts to get the wrong answer.
 

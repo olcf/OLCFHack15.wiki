@@ -6,9 +6,8 @@
       character*4 text
 
 #ifdef _OPENACC
-!$ACC update host(a) if (mode.eq.1)  !copies the data from device to host  
+!$ACC update host(a) if (mode.eq.1)  !copies the data from device to host, only if mode=1 and it was compiled with acc
 #endif
-c     if (nid.eq.0) write(6,*) text,(a(i),i=300,n) ! prints data on host
       if (nid.eq.0) then
           do i=1,n
              write(6,10) text,i,a(i)

@@ -1,5 +1,4 @@
-      
-      ```fortran
+```fortran
       subroutine print_acc(a,n,text,mode)
       include 'SIZE'
       integer n,i,mode

@@ -1,5 +1,6 @@
       
-      '''subroutine print_acc(a,n,text,mode)
+      '''fortran
+      subroutine print_acc(a,n,text,mode)
       include 'SIZE'
       integer n,i,mode
       real    a(n)
@@ -17,4 +18,5 @@ c     if (nid.eq.0) write(6,*) text,(a(i),i=300,n) ! prints data on host
       endif
 
       return
-      end'''
+      end
+'''

@@ -22,7 +22,7 @@ Limit this to a very short run to prevent a lot of output.
 
 See slides on nvprof [here](https://github.com/jefflarkin/openacc-hackathon-gpu-profiling)
 
-Here's [OLCF documentation] on profiling (https://www.olcf.ornl.gov/kb_articles/gpu-performance-tools/)
+Here's [OLCF documentation](https://www.olcf.ornl.gov/kb_articles/gpu-performance-tools/) on profiling 
 
 ### Command Line Profilers
 To use PGI/NVIDIA's command line profile information:

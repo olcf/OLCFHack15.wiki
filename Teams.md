@@ -1,5 +1,8 @@
 # AstroGPU
 
+Other teams may be interested in our prototype code which runs on the GPUs (with PGI 15.7) and has a ~4.4x speedup compared to OMP.  It can be found here: https://github.com/BoxLib-Codes/ode-openacc
+
+The 4.4x speedup is achieved in the code in the first-order/ directory.  We implement here a simple first-order ode integrator operating on a simple network of 3 isotopes.  first-order/NOTES contains some notes about the code and lessons learned.
 
 # GFDL
 

@@ -8,7 +8,7 @@ The 4.4x speedup is achieved in the code in the first-order/ directory.  We impl
 
 
 # HACME
-
+We are hacking the [Accelerated Climate Model for Energy](http://climatemodeling.science.energy.gov/projects/accelerated-climate-modeling-energy), a coupled Earth system model for DOE climate research. The focus for this years' Hackathon will be continued work on the CAM atmosphere component (especially the dynamics) and an initial effort to port the new MPAS-Ocean model using OpenACC.
 
 # NUMA
 

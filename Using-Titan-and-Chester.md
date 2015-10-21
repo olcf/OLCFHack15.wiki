@@ -1,5 +1,8 @@
+### Fun with batch queues
+When submitting your batch jobs, make sure to specify the account as `TRN001` and not `trn001`.  Our reservation is for the account `TRN001`, and it is case-sensitive.  Normally qsub makes the account number uppercase before handing things off to the scheduler but that doesn't appear to be the case on Chester.
+
 ### Run small "interactive" jobs on Chester:
-`qsub -I -l nodes=1,walltime=3600 -A trn001 -V`
+`qsub -I -l nodes=1,walltime=3600 -A TRN001 -V`
 get the prompt and run your test
 you will need to run `aprun` from `$MEMBERWORK/trn001`
 Don't forget the TRN001 or you won't be able to run.

@@ -13,6 +13,7 @@ If you get an error from `aprun` like *unable to change directory*, this probabl
 
 ### Using the module command from scripts:
 Source `/opt/modules/default/init/{bash,csh,sh,zsh}`
+You should be able to use `$MODULESHOME/init/{bash,csh,sh,zsh}` as well, and this should be portable between systems (since different systems install modules in different locations
 
 ### How to speed-up data movement
 Adding the `async` clause to data transfers will often force the data to be put into "pinned" memory, which will double the bandwidth of your transfers. With the PGI compiler, you may also want to try adding `-ta=tesla:pin`. Be sure to `acc wait` before you access it on the host again.

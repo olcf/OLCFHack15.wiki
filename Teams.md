@@ -26,3 +26,51 @@ Our application is a Toolbox for Urban Mobility Simulations (TUMS), which models
 
 
 # XGC
+
+Team:
+* Jianying Lang (Princeton Plasma Physics Laboratory)
+* Eisung Yoon (Rensselaer Polytechnic Institute)
+* Ed D'Azevedo (Oak Ridge National Laboratory)
+
+Application area:
+
+XGC1 is a gyrokinetic particle-in-cell code, which can include the
+magnetic separatrix and the biased material wall. Lagrangian equation
+of motion is used for time advancing the particles, while conserving
+the mass, canonical angular momentum, and energy.
+
+Approach:
+
+The electron particle push and multi-species collision are two 
+of the computational expensive computational modules.  
+The team has extracted simplified serial  versions of the two modules
+for porting to GPU using OpenACC.
+
+The initial version of collision kernel was parallelized using
+nested OpenMP.  A GPU version of  collision kernel was generated
+using  OpenACC directives.  There were some problems with race
+conditions problems in using advanced OpenACC "async" directives
+with OpenMP but these have been resolved with help from experts
+from Nvidia and PGI.  The experts help the team in using profiling
+tools (such as nvprof) to further optimized the OpenACC code.  On
+a small  test case with 24 cells on 32x64 velocity grid, the  OpenMP
+version using 16 threads took about 15.2 sec while the OpenACC
+without OpenMP took about 6 sec.  On going work is to exploit both
+multiple cores and GPU. 
+
+
+The particle push kernel was written to use OpenMP to call deeply
+nested (6 level deep) module subroutines to push individual particles.
+A GPU version of XGC has already been ported to GPU using PGI CUDA
+Fortran.  However this requires two copies of the  application code.
+One goal of the hackathon was to consider using OpenACC compiler
+directives to maintain a unified version of the code.
+
+The team was pleasantly surprised that OpenACC "routine" directive
+was able to handle the very deeply nested subroutine calls.  One
+major challenge  is the management of nested Fortran derived types
+with allocatable arrays.  One approach is to explicitly update each
+scalar and each allocatable type using OpenACC "update" or "enter
+data" directives. However, this requires significant amount of coding. 
+This is still an on-going effort.
+

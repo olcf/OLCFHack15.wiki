@@ -22,5 +22,7 @@ We are working to speed up a 2D physics-based model of the ionosphere [Sami2 is 
 
 
 # UrbanSmart
+Our application is a Toolbox for Urban Mobility Simulations (TUMS), which models urban transportation system. TUMS is a data-driven simulation platform that utilizes large volumes of heterogeneous data sources as an input to model and simulate a suite of very complex scenarios (such as evacuation and special event population). It estimates the impact of such scenarios on traffic engineering, planning, and dynamics of urban systems. There are three main components to this toolset - i) Data processing for generating initial input, ii) Simulation using TRANSIMS software, iii) Middleware and visualization. At Hackathon, we intend to scale TUMS to use OpenACC directives to program GPUs.  This in turn will helps us to utilize TUMS to use large geographical area (and eventually continental USA) simulating millions of vehicles at a finer granularity and at the same time. 
+
 
 # XGC

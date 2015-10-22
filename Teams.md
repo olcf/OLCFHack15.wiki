@@ -16,6 +16,7 @@ We are hacking the [Accelerated Climate Model for Energy](http://climatemodeling
 # NUCCOR
 
 # PETTT_SAMI3
+We are working to speed up a 2D physics-based model of the ionosphere [SAMI2 is Another Model of the Ionosphere] (http://www.nrl.navy.mil/ppd/branches/6790/sami2). 
 
 # STEPS
 

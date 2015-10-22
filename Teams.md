@@ -16,7 +16,7 @@ We are hacking the [Accelerated Climate Model for Energy](http://climatemodeling
 # NUCCOR
 
 # PETTT_SAMI3
-We are working to speed up a 2D physics-based model of the ionosphere [SAMI2 is Another Model of the Ionosphere] (http://www.nrl.navy.mil/ppd/branches/6790/sami2). 
+We are working to speed up a 2D physics-based model of the ionosphere [Sami2 is Another Model of the Ionosphere] (http://www.nrl.navy.mil/ppd/branches/6790/sami2). We have had some success in using OpenMP to improve the performance of the code and at the Hackathon we are targeting the same areas of the code using OpenACC. 
 
 # STEPS
 

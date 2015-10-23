@@ -214,11 +214,11 @@ The loop optimization example from the STEPS final presentation:
 
 #Timings (Tesla K80)#
 
-   Version              Duration            Grid Size      Block Size      Regs
-   Base:                54.666ms              (1 1 1)         (1 1 1)        13
-   Loop Independent:    38.912us             (32 1 1)       (128 1 1)        17
-   restrict:            23.680us             (32 1 1)       (128 1 1)        25
-   SoA:                 16.928us             (32 1 1)       (128 1 1)        17
-   SoA + restrict:      13.376us             (32 1 1)       (128 1 1)        25
-   2x work splitting:   9.1520us             (64 1 1)       (128 1 1)        21
-   4x work splitting:   7.1360us            (128 1 1)       (128 1 1)        21
+    Version              Duration            Grid Size      Block Size      Regs
+    Base:                54.666ms              (1 1 1)         (1 1 1)        13
+    Loop Independent:    38.912us             (32 1 1)       (128 1 1)        17
+    restrict:            23.680us             (32 1 1)       (128 1 1)        25
+    SoA:                 16.928us             (32 1 1)       (128 1 1)        17
+    SoA + restrict:      13.376us             (32 1 1)       (128 1 1)        25
+    2x work splitting:   9.1520us             (64 1 1)       (128 1 1)        21
+    4x work splitting:   7.1360us            (128 1 1)       (128 1 1)        21

@@ -16,7 +16,7 @@ https://www.researchgate.net/publication/282887372_Strong_Scaling_for_Numerical_
 
 NUMA also runs on GPUs thanks to the OCCA library. Progress reports on this portion of the work can be found here: https://www.earthsystemcog.org/projects/espc-numa.  NUMA, with OCCA spitting out CUDA kernels, has been shown to run at about 90% weak scaling efficiency using up to 16384 GPUs on Titan (OLCF).
 
-Our goal at this hackathon is to compare our OCCA implementation of NUMA with an OpenACC version. We wish to measure 1) performance and 2) amount of time required to port such codes to these new architectures.
+Our goal at this hackathon is to compare our OCCA implementation of NUMA with an OpenACC version. We wish to measure 1) performance and 2) amount of time required to port.
 
 # NUCCOR
 

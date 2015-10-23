@@ -52,6 +52,7 @@ of the computational expensive computational modules.
 The team has extracted simplified serial  versions of the two modules
 for porting to GPU using OpenACC.
 
+<!--
 The initial version of collision kernel was parallelized using
 nested OpenMP.  A GPU version of  collision kernel was generated
 using  OpenACC directives.  There were some problems with race
@@ -79,4 +80,4 @@ with allocatable arrays.  One approach is to explicitly update each
 scalar and each allocatable type using OpenACC "update" or "enter
 data" directives. However, this requires significant amount of coding. 
 This is still an on-going effort.
-
+-->

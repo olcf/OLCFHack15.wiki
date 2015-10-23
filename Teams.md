@@ -47,10 +47,10 @@ the mass, canonical angular momentum, and energy.
 
 Approach:
 
-The electron particle push and multi-species collision are two 
-of the computational expensive computational modules.  
-The team has extracted simplified serial  versions of the two modules
-for porting to GPU using OpenACC.
+The electron particle push and multi-species collision are two of
+the computational expensive computational modules.  The team has
+extracted simplified serial  versions of the two modules for porting
+to GPU using OpenACC.
 
 <!--
 The initial version of collision kernel was parallelized using

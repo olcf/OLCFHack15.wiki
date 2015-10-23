@@ -11,7 +11,12 @@ The 4.4x speedup is achieved in the code in the first-order/ directory.  We impl
 We are hacking the [Accelerated Climate Model for Energy](http://climatemodeling.science.energy.gov/projects/accelerated-climate-modeling-energy), a coupled Earth system model for DOE climate research. The focus for this years' Hackathon will be continued work on the CAM atmosphere component (especially the dynamics) and an initial effort to port the new MPAS-Ocean model using OpenACC.
 
 # NUMA
+NUMA is the Nonhydrostatic Unified Model of the Atmosphere (see http://faculty.nps.edu/fxgirald/projects/NUMA). NUMA was developed at the Department of Applied Mathematics of the Naval Postgraduate School in Monterey California. NUMA is a highly scalable model that has been shown to scale at 99.1% strong scaling efficiency on Mira (ALCF) using the entire 3 million MPI threads available.  The results of this study can be found in this paper:
+https://www.researchgate.net/publication/282887372_Strong_Scaling_for_Numerical_Weather_Prediction_at_Petascale_with_the_Atmospheric_Model_NUMA
 
+NUMA also runs on GPUs thanks to the OCCA library. Progress reports on this portion of the work can be found here: https://www.earthsystemcog.org/projects/espc-numa.  NUMA, with OCCA spitting out CUDA kernels, has been shown to run at about 90% weak scaling efficiency using up to 16384 GPUs on Titan (OLCF).
+
+Our goal at this hackathon is to compare our OCCA implementation of NUMA with an OpenACC version. We wish to measure 1) performance and 2) amount of time required to port such codes to these new architectures.
 
 # NUCCOR
 

@@ -31,6 +31,7 @@ Team:
 * Jianying Lang (Princeton Plasma Physics Laboratory)
 * Eisung Yoon (Rensselaer Polytechnic Institute)
 * Ed D'Azevedo (Oak Ridge National Laboratory)
+* Levi Barnes (NVIDIA mentor)
 
 Application area:
 

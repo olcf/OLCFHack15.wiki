@@ -22,6 +22,7 @@ The [Geophysical Fluid Dynamics Lab](http://www.gfdl.noaa.gov/) team is represen
 * Jeffrey	Durachta	GFDL NOAA, Princeton NJ
 * Zhi	Liang	GFDL/Engility
 * Garrett	Wright	NOAA GFDL Affiliate
+
 **Mentors**
 * Eric	Dolven	Cray, Inc
 * Simon	Layton	NVIDIA
@@ -36,6 +37,7 @@ We are hacking the [Accelerated Climate Model for Energy](http://climatemodeling
 * irina	Demeshko Sandia National Laboratories
 * Kate	Evans	ORNL
 * Salil	Mahajan	ORNL
+
 **Mentors**
 * Dave	Norton	The Portland Group
 * Matt 	Norman	ORNL
@@ -52,6 +54,7 @@ Our goal at this hackathon is to compare our OCCA implementation of NUMA with an
 **Team Members**
 * Daniel	Abdi	Naval Postgraduate School
 * Frank	Giraldo	Naval Postgraduate School
+
 **Mentors**
 * Mat	Colgrove	NVIDIA
 * Kshitij	Mehta	Total E&P (onsite at ORNL)
@@ -59,32 +62,38 @@ Our goal at this hackathon is to compare our OCCA implementation of NUMA with an
 
 
 # NUCCOR
-### Team Members
-Sven	Binder	University of Tennessee, ORNL
-Andreas	Ekstrom	University of Tennessee
-Gaute	Hagen	ORNL
-Gustav	Jansen	ORNL
-Thomas	Papenbrock	University of Tennessee
-Micah	Schuster	ORNL
-### Mentors
-Wayne	Joubert	ORNL
-Jeff	Larkin	NVIDIA
+<description>
+
+**Team Members**
+* Sven	Binder	University of Tennessee, ORNL
+* Andreas	Ekstrom	University of Tennessee
+* Gaute	Hagen	ORNL
+* Gustav	Jansen	ORNL
+* Thomas	Papenbrock	University of Tennessee
+* Micah	Schuster	ORNL
+
+**Mentors**
+* Wayne	Joubert	ORNL
+* Jeff	Larkin	NVIDIA
 
 # PETTT_SAMI3
 We are working to speed up a 2D physics-based model of the ionosphere [Sami2 is Another Model of the Ionosphere] (http://www.nrl.navy.mil/ppd/branches/6790/sami2). We have had some success in using OpenMP to improve the performance of the code and at the Hackathon we are targeting the same areas of the code using OpenACC. 
 
-### Team Members
-Sam	Cable	Naval Research Lab
-Douglas	Drob	Space Science Division, Naval Research Laboratory
-KOUSHIK	GHOSH	Engility ( DoD HPCMP PETTT Program)
-Guido	Klingbeil	Okinawa Institute of Science and Technology
-Christopher	Kung	Engility Corporation
-Sarah	McDonald	Naval Research Laboratory
-Raymond	Menzel	Engility/ NOAA / GFDL
-### Mentors
-Carl	Ponder	NVIDIA
-Brent	Leback	PGI
+**Team Members**
+* Sam	Cable	Naval Research Lab
+* Douglas	Drob	Space Science Division, Naval Research Laboratory
+* KOUSHIK	GHOSH	Engility ( DoD HPCMP PETTT Program)
+* Guido	Klingbeil	Okinawa Institute of Science and Technology
+* Christopher	Kung	Engility Corporation
+* Sarah	McDonald	Naval Research Laboratory
+* Raymond	Menzel	Engility/ NOAA / GFDL
+
+**Mentors**
+* Carl	Ponder	NVIDIA
+* Brent	Leback	PGI
+
 # STEPS
+<description>
 
 
 # UrbanSmart

@@ -4,11 +4,41 @@ Other teams may be interested in our prototype code which runs on the GPUs (with
 
 The 4.4x speedup is achieved in the code in the first-order/ directory.  We implement here a simple first-order ode integrator operating on a simple network of 3 isotopes.  first-order/NOTES contains some notes about the code and lessons learned.
 
+### Team Members
+* Adam	Jacobs	Stony Brook University
+* Philip	Jones	Los Alamos National Lab
+* Max	Katz	Stony Brook University
+* Chris	Malone	Los Alamos National Laboratory
+* Donald	Willcox	Stony Brook University
+### Mentors
+* Oscar 	Hernandez	ORNL
+* Markus	Wetzstein	CSCS - Swiss National Supercomputing Centre
+
 # GFDL
 The [Geophysical Fluid Dynamics Lab](http://www.gfdl.noaa.gov/) team is representing one of NOAA's OAR Coupled Climate model shops for long term climate and high impact weather research.  Our model has been in development for many decades, [widely supporting research in this domain](https://en.wikipedia.org/wiki/Geophysical_Fluid_Dynamics_Laboratory). It has demonstrated  good strong and weak scaling on x86 and BGQ platforms with our hybrid MPI+OpenMP model.  We have been exploring systems and methods to leverage emerging novel hardware architectures and Fortran-friendly compiler developments such as OpenACC into our code base.  Our efforts at the Hackathon has highlighted challenges with our code and the state of available compilers as applied to our code.  However, we were able to demonstrate as a side project the raw power of modern GPUs as applied to a completely fresh implementation of a Radiation domain specific computation using simple unoptimized CUDA C and believe that OpenACC can deliver similar successes going forward.
 
+### Team Members
+Jeffrey	Durachta	GFDL NOAA, Princeton NJ
+Zhi	Liang	GFDL/Engility
+Garrett	Wright	NOAA GFDL Affiliate
+### Mentors
+Eric	Dolven	Cray, Inc
+Simon	Layton	NVIDIA
+
 # HACME
 We are hacking the [Accelerated Climate Model for Energy](http://climatemodeling.science.energy.gov/projects/accelerated-climate-modeling-energy), a coupled Earth system model for DOE climate research. The focus for this years' Hackathon will be continued work on the CAM atmosphere component (especially the dynamics) and an initial effort to port the new MPAS-Ocean model using OpenACC.
+
+### Team Members
+Rick	Archibald	ORNL
+Peter	Bosler	Sandia National Laboratories
+Glenn	Brook	University of Tennessee
+irina	Demeshko Sandia National Laboratories
+Kate	Evans	ORNL
+Salil	Mahajan	ORNL
+### Mentors
+Dave	Norton	The Portland Group
+Matt 	Norman	ORNL
+
 
 # NUMA
 NUMA is the Nonhydrostatic Unified Model of the Atmosphere (see http://faculty.nps.edu/fxgirald/projects/NUMA). NUMA was developed at the Department of Applied Mathematics of the Naval Postgraduate School in Monterey California. NUMA is a highly scalable model that has been shown to scale at 99.1% strong scaling efficiency on Mira (ALCF) using the entire 3 million MPI threads available.  The results of this study can be found in this paper:
@@ -18,11 +48,41 @@ NUMA also runs on GPUs thanks to the OCCA library. Progress reports on this port
 
 Our goal at this hackathon is to compare our OCCA implementation of NUMA with an OpenACC version. We wish to measure 1) performance and 2) amount of time required to port.
 
+### Team Members
+Daniel	Abdi	Naval Postgraduate School
+Frank	Giraldo	Naval Postgraduate School
+### Mentors
+Mat	Colgrove	NVIDIA
+Kshitij	Mehta	Total E&P (onsite at ORNL)
+Matthew	Otten	Cornell University
+
+
 # NUCCOR
+### Team Members
+Sven	Binder	University of Tennessee, ORNL
+Andreas	Ekstrom	University of Tennessee
+Gaute	Hagen	ORNL
+Gustav	Jansen	ORNL
+Thomas	Papenbrock	University of Tennessee
+Micah	Schuster	ORNL
+### Mentors
+Wayne	Joubert	ORNL
+Jeff	Larkin	NVIDIA
 
 # PETTT_SAMI3
 We are working to speed up a 2D physics-based model of the ionosphere [Sami2 is Another Model of the Ionosphere] (http://www.nrl.navy.mil/ppd/branches/6790/sami2). We have had some success in using OpenMP to improve the performance of the code and at the Hackathon we are targeting the same areas of the code using OpenACC. 
 
+### Team Members
+Sam	Cable	Naval Research Lab
+Douglas	Drob	Space Science Division, Naval Research Laboratory
+KOUSHIK	GHOSH	Engility ( DoD HPCMP PETTT Program)
+Guido	Klingbeil	Okinawa Institute of Science and Technology
+Christopher	Kung	Engility Corporation
+Sarah	McDonald	Naval Research Laboratory
+Raymond	Menzel	Engility/ NOAA / GFDL
+### Mentors
+Carl	Ponder	NVIDIA
+Brent	Leback	PGI
 # STEPS
 
 

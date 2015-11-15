@@ -169,4 +169,4 @@ This is still an on-going effort.
 * Ed D'Azevedo ORNL
 
 **Mentor**
-* Levi Barnes NVIDIA mentor
+* Levi Barnes NVIDIA 

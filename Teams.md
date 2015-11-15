@@ -80,13 +80,14 @@ Our goal at this hackathon is to compare our OCCA implementation of NUMA with an
 We are working to speed up a 2D physics-based model of the ionosphere [Sami2 is Another Model of the Ionosphere] (http://www.nrl.navy.mil/ppd/branches/6790/sami2). We have had some success in using OpenMP to improve the performance of the code and at the Hackathon we are targeting the same areas of the code using OpenACC. 
 
 **Team Members**
-* Sam	Cable	Naval Research Lab
-* Douglas	Drob	Space Science Division, Naval Research Laboratory
-* KOUSHIK	GHOSH	Engility ( DoD HPCMP PETTT Program)
-* Guido	Klingbeil	Okinawa Institute of Science and Technology
+* Koushik	Ghosh	Engility Corporation
+* Raymond	Menzel	Engility Corporation
+* Michael	Stokes	Engility Corporation
 * Christopher	Kung	Engility Corporation
 * Sarah	McDonald	Naval Research Laboratory
-* Raymond	Menzel	Engility/ NOAA / GFDL
+* Sam	Cable	Naval Research Laboratory
+* Douglas	Drob	Space Science Division, Naval Research Laboratory
+* Guido	Klingbeil	Okinawa Institute of Science and Technology
 
 **Mentors**
 * Carl	Ponder	NVIDIA
@@ -95,18 +96,27 @@ We are working to speed up a 2D physics-based model of the ionosphere [Sami2 is 
 # STEPS
 <description>
 
+**Team Members**
+* Ewart	Timothee	EPFL Blue Brain Project
+* Stuart (Sam)	Yates	EPFL Blue Brain Project
+* fabien	delalondre	EPFL Blue Brain Project
+**Mentor**
+* Jakob	Progsch	Nvidia
 
 # UrbanSmart
 Our application is a Toolbox for Urban Mobility Simulations (TUMS), which models urban transportation system. TUMS is a data-driven simulation platform that utilizes large volumes of heterogeneous data sources as an input to model and simulate a suite of very complex scenarios (such as evacuation and special event population). It estimates the impact of such scenarios on traffic engineering, planning, and dynamics of urban systems. There are three main components to this toolset - i) Data processing for generating initial input, ii) Simulation using TRANSIMS software, iii) Middleware and visualization. At Hackathon, we intend to scale TUMS to use OpenACC directives to program GPUs.  This in turn will helps us to utilize TUMS to use large geographical area (and eventually continental USA) simulating millions of vehicles at a finer granularity and at the same time. 
 
+**Team Members**
+* Rajasekar	Karthik	ORNL
+* Cheng	Liu	ORNL
+* Dilip	Patlolla	ORNL
+* Gautam	Thakur	ORNL
+
+**Mentors**
+* Mark	Berrill	ORNL
+* Adam	Simpson	ORNL
 
 # XGC
-
-Team:
-* Jianying Lang (Princeton Plasma Physics Laboratory)
-* Eisung Yoon (Rensselaer Polytechnic Institute)
-* Ed D'Azevedo (Oak Ridge National Laboratory)
-* Levi Barnes (NVIDIA mentor)
 
 Application area:
 
@@ -151,3 +161,10 @@ scalar and each allocatable type using OpenACC "update" or "enter
 data" directives. However, this requires significant amount of coding. 
 This is still an on-going effort.
 -->
+
+**Team Members**
+* Jianying Lang Princeton Plasma Physics Laboratory
+* Eisung Yoon Rensselaer Polytechnic Institute
+* Ed D'Azevedo ORNL
+**Mentor**
+* Levi Barnes NVIDIA mentor

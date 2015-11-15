@@ -100,6 +100,7 @@ We are working to speed up a 2D physics-based model of the ionosphere [Sami2 is 
 * Ewart	Timothee	EPFL Blue Brain Project
 * Stuart (Sam)	Yates	EPFL Blue Brain Project
 * fabien	delalondre	EPFL Blue Brain Project
+
 **Mentor**
 * Jakob	Progsch	Nvidia
 
@@ -166,5 +167,6 @@ This is still an on-going effort.
 * Jianying Lang Princeton Plasma Physics Laboratory
 * Eisung Yoon Rensselaer Polytechnic Institute
 * Ed D'Azevedo ORNL
+
 **Mentor**
 * Levi Barnes NVIDIA mentor
